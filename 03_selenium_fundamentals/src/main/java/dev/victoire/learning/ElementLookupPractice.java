@@ -1,9 +1,9 @@
-package dev.victoire.learning
+package dev.victoire.learning;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChomeDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 
 public class ElementLookupPractice{
     public static void main(String[] arg){
@@ -18,7 +18,6 @@ public class ElementLookupPractice{
             System.out.println("Located element tag:"+ textBox.getTagName());
 
             // Locate the submit button using its tag name
-            WebElement submit button using its tag name
             WebElement submitButton = driver.findElement(By.tagName("button"));
             
             System.out.println("Located button tag: "+ submitButton.getTagName());
@@ -27,6 +26,4 @@ public class ElementLookupPractice{
             driver.quit();
         }
     }
-
-
 }
